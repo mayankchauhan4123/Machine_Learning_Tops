@@ -1,0 +1,11 @@
+splitter,fold,fold_churn_rate,fold_f1,mean_f1,std_f1
+KFold(n_splits=5),1,0.0675,0.1846,0.3159,0.0673
+KFold(n_splits=5),2,0.22,0.3373,0.3159,0.0673
+KFold(n_splits=5),3,0.19,0.3745,0.3159,0.0673
+KFold(n_splits=5),4,0.1625,0.3523,0.3159,0.0673
+KFold(n_splits=5),5,0.11,0.3307,0.3159,0.0673
+StratifiedKFold(n_splits=5),1,0.15,0.3432,0.3335,0.034
+StratifiedKFold(n_splits=5),2,0.15,0.3913,0.3335,0.034
+StratifiedKFold(n_splits=5),3,0.15,0.2907,0.3335,0.034
+StratifiedKFold(n_splits=5),4,0.15,0.3111,0.3335,0.034
+StratifiedKFold(n_splits=5),5,0.15,0.3314,0.3335,0.034
