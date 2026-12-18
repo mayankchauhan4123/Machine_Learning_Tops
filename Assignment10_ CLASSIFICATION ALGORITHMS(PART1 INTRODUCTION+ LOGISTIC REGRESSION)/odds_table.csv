@@ -1,0 +1,5 @@
+feature,log_odds,odds_ratio
+intercept,-13.3798,2e-06
+study_hours,0.1698,1.1851
+attendance_pct,0.0914,1.0957
+previous_mock_score,0.0901,1.0943
