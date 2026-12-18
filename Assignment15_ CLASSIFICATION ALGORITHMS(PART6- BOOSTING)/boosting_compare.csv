@@ -1,0 +1,5 @@
+model,train_accuracy,test_accuracy,train_time_sec
+Decision Tree,0.9805,0.7399,0.00403
+Random Forest (100),0.9805,0.7848,0.21232
+AdaBoost (50),0.8234,0.7713,0.09252
+Gradient Boosting (200),0.9311,0.7937,0.22737
