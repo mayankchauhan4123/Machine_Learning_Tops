@@ -1,0 +1,3 @@
+model,mse,rmse,mae,r2
+Simple Model (flat_area_sqft),1669.5497,40.8601,34.4431,0.5382
+"Multiple Model (area, occupants, ac)",734.8888,27.1088,21.9126,0.7967
