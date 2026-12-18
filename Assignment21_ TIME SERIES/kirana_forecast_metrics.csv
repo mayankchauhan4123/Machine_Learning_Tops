@@ -1,0 +1,4 @@
+model,mae,rmse,mape_pct,smape_pct
+Seasonal Naive (lag_7),1625.41,2424.67,11.95,11.65
+Random Forest (200),915.99,1436.67,6.6,6.68
+XGBoost (300),898.55,1337.17,6.58,6.64
