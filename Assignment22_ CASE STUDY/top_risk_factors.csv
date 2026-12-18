@@ -1,0 +1,6 @@
+feature,importance
+credit_score,0.214
+monthly_income_inr,0.2097
+loan_amount_inr,0.1918
+age,0.1332
+existing_emis,0.0794
