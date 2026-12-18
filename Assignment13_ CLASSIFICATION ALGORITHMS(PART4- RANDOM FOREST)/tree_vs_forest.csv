@@ -1,0 +1,3 @@
+model,train_accuracy,test_accuracy,gap
+DecisionTreeClassifier,1.0,0.7053,0.2947
+RandomForestClassifier (100),1.0,0.7333,0.2667
