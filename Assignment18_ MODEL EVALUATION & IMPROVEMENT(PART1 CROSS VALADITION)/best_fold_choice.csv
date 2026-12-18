@@ -1,0 +1,4 @@
+folds,mean_f1,std_f1,runtime_sec,chosen
+3,0.3216,0.0184,0.9761,True
+5,0.3335,0.034,1.6283,False
+10,0.3468,0.0552,3.2483,False
