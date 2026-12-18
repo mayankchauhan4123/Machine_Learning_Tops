@@ -1,0 +1,5 @@
+feature,vif_before,vif_after,train_mse_before,train_mse_after,test_mse_before,test_mse_after
+flat_area_sqft,34.8207,1.0068,667.0677,667.372,803.6344,799.6721
+carpet_area_sqft,34.8453,,667.0677,667.372,803.6344,799.6721
+occupants,1.0031,1.0027,667.0677,667.372,803.6344,799.6721
+ac_count,1.0058,1.0052,667.0677,667.372,803.6344,799.6721
