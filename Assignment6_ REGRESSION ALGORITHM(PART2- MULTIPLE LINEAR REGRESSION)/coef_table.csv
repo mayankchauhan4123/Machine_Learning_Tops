@@ -1,0 +1,6 @@
+feature,coefficient,unit_change_meaning
+intercept,44.408,Baseline monthly_units = 44.41 when all features are 0
+flat_area_sqft,0.1119,1 extra flat_area_sqft changes monthly_units by +0.1119
+carpet_area_sqft,0.0099,1 extra carpet_area_sqft changes monthly_units by +0.0099
+occupants,13.414,1 extra occupants changes monthly_units by +13.4140
+ac_count,18.1261,1 extra ac_count changes monthly_units by +18.1261
